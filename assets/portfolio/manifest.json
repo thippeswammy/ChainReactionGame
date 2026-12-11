@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "repo": "ChainReactionGame",
+  "updatedAt": "2026-12-11T18:21:01Z",
+  "items": [
+    {
+      "type": "video",
+      "src": "chain_reaction_gameplay.mp4",
+      "poster": "chain_reaction_gameplay.poster.webp",
+      "title": "Chain Reaction Strategy Game \u2014 Complete Demo",
+      "width": 1280,
+      "height": 720,
+      "duration": 23.03,
+      "hasAudio": true
+    },
+    {
+      "type": "image",
+      "src": "chain_reaction_screen_01.webp",
+      "title": "Chain Reaction Grid State",
+      "width": 562,
+      "height": 907,
+      "fit": "contain"
+    }
+  ]
+}
